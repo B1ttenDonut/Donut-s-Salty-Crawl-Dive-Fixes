@@ -1,0 +1,18 @@
+{
+  "$schema": "https://moddbcdn.vintagestory.at/schema/modinfo.latest.json",
+  "type": "Code",
+  "modid": "donutssaltyscrawlfix",
+  "name": "Donut's Salty Crawl&Dive Fixes",
+  "authors": [
+    "BittenDonut"
+  ],
+  "description": "Allows crawling from crouching and fixes stand up detection for non standard character sizes",
+  "version": "1.0.0",
+  "side": "Universal",
+  "requiredOnClient": true,
+  "requiredOnServer": true,
+  "dependencies": {
+    "game": "1.22.0",
+    "crawlanddive": "0.2.5"
+  }
+}
